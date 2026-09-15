@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Industries | Elite Dev</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Open Sans', sans-serif;
+}
+
+body{
+  background:#0b1220;
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  padding:100px 10%;
+  text-align:center;
+  background:linear-gradient(135deg,#0b1220,#111c33);
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  max-width:700px;
+  margin:auto;
+  color:#b8c2d9;
+  line-height:1.6;
+}
+
+/* GRID */
+.container{
+  padding:60px 10%;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:16px;
+  padding:25px;
+  transition:0.4s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  background:rgba(37,99,235,0.15);
+  border-color:#2563eb;
+}
+
+.card h2{
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:14px;
+  color:#cbd5e1;
+  line-height:1.6;
+  margin-bottom:15px;
+}
+
+/* BADGE */
+.badge{
+  display:inline-block;
+  padding:5px 12px;
+  font-size:12px;
+  border-radius:20px;
+  background:#2563eb;
+  margin-bottom:12px;
+}
+
+/* PRICE */
+.price{
+  font-weight:600;
+  color:#22c55e;
+  font-size:14px;
+}
+
+/* ANIMATION */
+.card{
+  opacity:0;
+  transform:translateY(30px);
+  transition:0.6s ease;
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  color:#94a3b8;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>Industries We Serve</h1>
+  <p>
+    We deliver AI-powered digital transformation solutions across multiple industries
+    including finance, healthcare, manufacturing, energy, education, travel, and retail.
+  </p>
+</section>
+
+<section class="container">
+  <div class="grid">
+
+    <div class="card">
+      <span class="badge">Banking & Finance</span>
+      <h2>Secure FinTech Solutions</h2>
+      <p>Digital banking platforms, fraud detection systems, AI analytics, and secure financial applications.</p>
+      <div class="price">From LKR 120,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Manufacturing</span>
+      <h2>Smart Factory Systems</h2>
+      <p>IoT automation, predictive maintenance, and industrial AI for next-gen manufacturing efficiency.</p>
+      <div class="price">From LKR 150,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Education</span>
+      <h2>EdTech Platforms</h2>
+      <p>LMS systems, AI tutors, online learning platforms, and student performance analytics dashboards.</p>
+      <div class="price">From LKR 80,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Energy</span>
+      <h2>Smart Energy Systems</h2>
+      <p>Energy monitoring, smart grid optimization, and AI-powered sustainability dashboards.</p>
+      <div class="price">From LKR 200,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Healthcare</span>
+      <h2>HealthTech & AI Diagnostics</h2>
+      <p>Hospital systems, telemedicine, AI medical imaging, and healthcare data platforms.</p>
+      <div class="price">From LKR 100,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Travel</span>
+      <h2>Travel & Hospitality Tech</h2>
+      <p>Booking systems, travel apps, hotel platforms, and AI customer support solutions.</p>
+      <div class="price">From LKR 90,000+</div>
+    </div>
+
+    <div class="card">
+      <span class="badge">Retail</span>
+      <h2>E-Commerce Solutions</h2>
+      <p>Online stores, POS systems, AI recommendation engines, and retail analytics dashboards.</p>
+      <div class="price">From LKR 110,000+</div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Elite Dev — AI & Digital Transformation Company
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+function showOnScroll(){
+  const triggerBottom = window.innerHeight * 0.85;
+
+  cards.forEach(card=>{
+    const top = card.getBoundingClientRect().top;
+
+    if(top < triggerBottom){
+      card.classList.add('show');
+    }
+  });
+}
+
+window.addEventListener('scroll', showOnScroll);
+window.addEventListener('load', showOnScroll);
+</script>
+
+</body>
+</html>
+
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Open Sans', sans-serif;
+}
+
+body{
+  background:#0b1220;
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  padding:100px 10%;
+  text-align:center;
+  background:linear-gradient(135deg,#0b1220,#111c33);
+}
+
+.hero h1{
+  font-size:52px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  max-width:750px;
+  margin:auto;
+  color:#b8c2d9;
+  line-height:1.7;
+}
+
+/* GRID */
+.container{
+  padding:70px 10%;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:18px;
+  padding:25px;
+  transition:0.4s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:translateY(-12px);
+  border-color:#2563eb;
+  background:rgba(37,99,235,0.12);
+}
+
+/* TITLE */
+.card h2{
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+/* TEXT */
+.card p{
+  font-size:14px;
+  color:#cbd5e1;
+  line-height:1.6;
+  margin-bottom:15px;
+}
+
+/* TAG */
+.tag{
+  display:inline-block;
+  padding:5px 12px;
+  font-size:12px;
+  border-radius:20px;
+  background:#2563eb;
+  margin-bottom:10px;
+}
+
+/* PRICE */
+.price{
+  font-weight:600;
+  color:#22c55e;
+  font-size:14px;
+  margin-top:10px;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:15px;
+  padding:10px 18px;
+  border:none;
+  border-radius:30px;
+  background:#2563eb;
+  color:#fff;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#1d4ed8;
+}
+
+/* ANIMATION */
+.card{
+  opacity:0;
+  transform:translateY(30px);
+  transition:0.6s ease;
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  color:#94a3b8;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</head>
+    
+<footer>
+  © 2026 Elite Dev — AI & Software Innovation Company
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+function reveal(){
+  const trigger = window.innerHeight * 0.85;
+
+  cards.forEach(card=>{
+    const top = card.getBoundingClientRect().top;
+
+    if(top < trigger){
+      card.classList.add('show');
+    }
+  });
+}
+
+window.addEventListener('scroll', reveal);
+window.addEventListener('load', reveal);
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portfolio | Elite Dev</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;

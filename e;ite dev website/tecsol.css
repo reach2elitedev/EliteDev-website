@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0a0f1f;
+    color:#fff;
+}
+
+header{
+    padding:80px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#f59e0b,#ef4444);
+}
+
+header h1{
+    font-size:42px;
+}
+
+section{
+    padding:60px 10%;
+}
+.block{
+    background:#111827;
+    margin:20px 0;
+    padding:25px;
+    border-radius:12px;
+}
+
+h2{
+    color:#f59e0b;
+}
+
+.tag{
+    display:inline-block;
+    background:#1f2937;
+    padding:8px 12px;
+    margin:5px;
+    border-radius:8px;
+}
+footer{
+    text-align:center;
+    padding:30px;
+    background:#050914;
+}
