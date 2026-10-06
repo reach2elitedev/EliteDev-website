@@ -1,4 +1,4 @@
-```javascript
+
 /* =========================================================
    ELITE DEV — MAIN JAVASCRIPT
    Hero Slider
@@ -34,7 +34,31 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
     }
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", function () {
+
+        menuToggle.classList.toggle("active");
+        navMenu.classList.toggle("active");
+
+    });
+
+    // Close menu when clicking a link
+    const navLinks = navMenu.querySelectorAll("a");
+
+    navLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+            menuToggle.classList.remove("active");
+            navMenu.classList.remove("active");
+        });
+    });
+
+});
+</script>
 
     /* =====================================================
        CLOSE MOBILE NAV WHEN LINK IS CLICKED
