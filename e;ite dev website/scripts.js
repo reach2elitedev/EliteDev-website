@@ -4,6 +4,33 @@ const nav = document.querySelector("nav");
 hamburger.addEventListener("click", () => {
     nav.classList.toggle("active");
 });
+document.addEventListener("DOMContentLoaded", () => {
+  const button = document.getElementById("hamburger");
+  const menu = document.getElementById("main-menu");
+
+  if (!button || !menu) return;
+
+  button.addEventListener("click", () => {
+    const isOpen = menu.classList.toggle("open");
+
+    button.setAttribute("aria-expanded", String(isOpen));
+    button.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+    button.textContent = isOpen ? "×" : "☰";
+  });
+
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menu.classList.remove("open");
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-label", "Open navigation menu");
+      button.textContent = "☰";
+    });
+  });
+});
+
 const slides = document.querySelectorAll('.slide');
   const dots = document.querySelectorAll('.dot');
 
